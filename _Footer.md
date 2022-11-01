@@ -3,7 +3,7 @@ WebP is an image file format developed by Google intended as a replacement for J
 
 ![WebP_IMAGE](https://developers.google.com/static/speed/webp/images/webplogo.png)
 
-Reference: https://developers.google.com/speed/webp
+- Reference: https://developers.google.com/speed/webp
 
 # Demo
 ![GUI_DEMO](https://github.com/myon-bioinformatics/convert_img_fmt_to_webp-GUI-/blob/main/Convert%20to%20webp%20files_demo.webp)
